@@ -1,4 +1,4 @@
-Welcome to the apache-on-linux wiki!
+#  Welcome to the apache-on-linux wiki!
 I will take you through a structured approach to:
 
     Create user groups, user directories and add files to each directory.
